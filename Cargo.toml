@@ -1,0 +1,21 @@
+[package]
+name = "nestrs-passport"
+version = "0.2.1"
+edition = "2024"
+rust-version = "1.90"
+description = "Passport strategy integration for Nest Rust HTTP requests"
+license = "MIT"
+repository = "https://github.com/nestrust/nestrs-passport"
+homepage = "https://github.com/nestrust/nestrs-passport"
+documentation = "https://docs.rs/nestrs-passport"
+readme = "README.md"
+
+[lib]
+name = "nest_passport"
+path = "index.rs"
+
+[dependencies]
+thiserror = "2"
+serde = { version = "1", features = ["derive"] }
+nest-core = { package = "nestrs-nest", path = "../nestrs-nest/packages/core", version = "0.2.1" }
+serde_json = { version = "1", features = ["preserve_order"] }
