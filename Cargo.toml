@@ -17,5 +17,8 @@ path = "index.rs"
 [dependencies]
 thiserror = "2"
 serde = { version = "1", features = ["derive"] }
-nest-core = { package = "nestrs-nest", path = "../nestrs-nest/packages/core", version = "0.2.1" }
+nest-core = { package = "nestrs-nest", version = "0.2.4" }
 serde_json = { version = "1", features = ["preserve_order"] }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt"] }
